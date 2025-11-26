@@ -7,6 +7,14 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Wishlist extends Model
 {
+    /**
+     * The table associated with the model.
+     *
+     * @var string
+     */
+    // BARIS INI ADALAH SOLUSINYA
+    protected $table = 'wishlist_items';
+
     protected $fillable = [
         'user_id',
         'product_id',
